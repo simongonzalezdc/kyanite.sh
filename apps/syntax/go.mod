@@ -6,7 +6,7 @@ require (
 	github.com/adrg/frontmatter v0.2.0
 	github.com/adrg/xdg v0.5.3
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/jung-kurt/gofpdf v1.16.2
 	github.com/kyanite/ai v0.0.0
 	github.com/kyanite/appnames v0.0.0-00010101000000-000000000000
